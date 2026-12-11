@@ -24,8 +24,20 @@ Each volume is separately deposited on Zenodo; the record numbers and DOIs are i
 | `QUESTIONS.md` | thirty-three open items lifted from the volumes' own Boundaries / Open Problems / not_run registers, in three tiers |
 | `AGENT-FACING.md` | the same thirty-three as receipt cells AS-01..AS-33: claim / input / operation / output / verifier / failure branch / weight / ETA |
 | `ANCHORING.md` | the citation format rows use to point at this repository |
-| `MANIFEST.txt` | sha256 of the seventeen attached PDFs |
+| `MANIFEST.txt` | sha256 of every file under `attachments/` — 17 PDFs plus 17 text tracks, 34 rows |
 | `DOIS.json` | Zenodo record, DOI, byte size, md5 and sha256 per volume |
+
+**双轨 / Dual track**: `attachments/<volume>.pdf` is the authoritative source;
+`attachments/text/AS-<volume>.md` is a verbatim extraction (PyMuPDF) for localization only.
+The text header records the PDF's sha256, so the two tracks are bound by hash. A quote
+belongs in an anchor only if it appears in the text track; a quote that appears only in
+one track is recorded as debt, and its anchor state is `filed`, not `verified`.
+
+Naming note: the files keep their original published names rather than an `ATT-NN` scheme,
+matching the four existing corpora in this account (`hopf-arithmetic-corpus`,
+`negative-information-corpus`, `constraint-failure-corpus`, `semantic-grounding-corpus`).
+The text track uses the series shorthand `AS-<volume>`, as `ladder-of-truncation-corpus`
+uses `LT-<volume>` and `ai-verdicts-corpus` uses `AV-<volume>`.
 
 The register holds the cells as `ROW-2026-0173..0205` after intake.
 
