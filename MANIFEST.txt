@@ -1,0 +1,18 @@
+sha256  file
+bb70a0461c406cb1f6a2393a79c02f1c704efbf30fafcc3f020ed6b65f58b863  attachments/Algebraic Stability and Cosmological Structure 0 - The Principle of Algebraic Stability — The Ultimate Form of Physical Laws.pdf
+c85f606eaca7870a51c3c53d1605853834a5bfa7535512dc4746281d9793e7bf  attachments/Algebraic Stability and Cosmological Structure A - The Necessity of G2 Manifolds — From Self-Referential Dynamics to Exceptional Holonomy.pdf
+f555ccdb751ce7489c2a36c84d262c35536240ebdc0595e0fae8babf9e94c006  attachments/Algebraic Stability and Cosmological Structure B - The Geometric Origin of Three Fermion Generations.pdf
+98a8b56c6bde85027f93c655961771130aef5158b82457d6b127864bc1f94f3c  attachments/Algebraic Stability and Cosmological Structure C - Information-Algebraic Dynamics and the Emergent Uniqueness of G2 Compactification.pdf
+3cd06295bff25e1550e2afa9cca24a4c8298a40799c2815bce304811f2bd848b  attachments/Algebraic Stability and Cosmological Structure D - From Information Phase Transitions to Three Fermion Generations.pdf
+f93be66657ed92093ace8ee0606bb92f017ce4d8b70287cb498100ed9ab7b55c  attachments/Algebraic Stability and Cosmological Structure E - The Arithmetic Necessity of Three Fermion Generations.pdf
+1fe4c9a477f14c657c86f4a626b9ebe916bf03b9488ac5b546db81e231bc0cc7  attachments/Algebraic Stability and Cosmological Structure F - The eta16 Index Rigidity Criterion.pdf
+b9c0399068753555ce9f311caeca9affa97231d398c42c144d205c3b90a8dba1  attachments/Algebraic Stability and Cosmological Structure G - Information Dynamics and Vacuum Selection.pdf
+e756316a0bddd5669abf1361d4f619016c860e343a3e7442de8d34c307002f20  attachments/Algebraic Stability and Cosmological Structure H - Constraint Network Dynamics and the Mass Spectrum.pdf
+56d2d54ec2725b4cfd7de47f75371eeb0f70d15f8ea888b775192b3f430d1cbc  attachments/Algebraic Stability and Cosmological Structure I - Axiomatic Derivation of the Information Potential and the Topological Necessity of Causal Priority.pdf
+92cad8be6c852c023e8d48fa27a015b8b89f1a68f0685abbf3cbc0da12c4307a  attachments/Algebraic Stability and Cosmological Structure J - Information Quantization and the Necessity of eta = ln 2 --- From Logical Emergence to Zero Axioms.pdf
+98dfbda8c85bcfdbe7038f2838b6a5deefaebc7595fa005c7c5d595983c4944e  attachments/Algebraic Stability and Cosmological Structure K - The Topological Necessity of Classical Logic.pdf
+e8089452282409b2357e506962d2d3dff192911bd8b4649336b7eaf395e065a7  attachments/Algebraic Stability and Cosmological Structure L - The Constraint-Network Deduction Method --- A General Methodological Template from Logical Force to Theoretical Physics.pdf
+31322e144c902ff7edf0171807f845eb989a6882af3324b2b5b1258b913312d2  attachments/Algebraic Stability and Cosmological Structure M - The Closed Form of the Singular Chiral Index, the Defect Charge Lattice, and the Arithmetic of Three.pdf
+02ef3fb1b6ca6262f77fbab78a19e029b89e77ff7c34e112f442f6812c84977f  attachments/Algebraic Stability and Cosmological Structure N - Unimodular Structure of the Representation Ring of the Binary Icosahedral Group --- Lattice-Theoretic Form of the Closure Criterion and Lattice Generation by Charges.pdf
+a55cd1f1c241748dcb0278247e22b97e4598d9aa5a21865d5a0f600a334a79dd  attachments/Algebraic Stability and Cosmological Structure O - Arithmetic Obstruction to the Chiral Charge of a Conical Defect --- the p-adic Decomposition of the Discriminant and the Reality Threshold.pdf
+6c67b2b8b6f7bb2fbfd42c57ac34d14332cad2070196882552eca73600fea97a  attachments/Algebraic Stability and Cosmological Structure P - The Real Reachable Charge Set and the KO Threshold of the Conical Index --- Closed Forms of the Frobenius-Schur Indicator and the Classification of Three Families.pdf
