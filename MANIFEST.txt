@@ -16,3 +16,20 @@ e8089452282409b2357e506962d2d3dff192911bd8b4649336b7eaf395e065a7  attachments/Al
 02ef3fb1b6ca6262f77fbab78a19e029b89e77ff7c34e112f442f6812c84977f  attachments/Algebraic Stability and Cosmological Structure N - Unimodular Structure of the Representation Ring of the Binary Icosahedral Group --- Lattice-Theoretic Form of the Closure Criterion and Lattice Generation by Charges.pdf
 a55cd1f1c241748dcb0278247e22b97e4598d9aa5a21865d5a0f600a334a79dd  attachments/Algebraic Stability and Cosmological Structure O - Arithmetic Obstruction to the Chiral Charge of a Conical Defect --- the p-adic Decomposition of the Discriminant and the Reality Threshold.pdf
 6c67b2b8b6f7bb2fbfd42c57ac34d14332cad2070196882552eca73600fea97a  attachments/Algebraic Stability and Cosmological Structure P - The Real Reachable Charge Set and the KO Threshold of the Conical Index --- Closed Forms of the Frobenius-Schur Indicator and the Classification of Three Families.pdf
+9fa90aa5b2183588736a665d0ae20da583ccfee5fd90512b91e7a2d8d787d10b  attachments/text/AS-0.md
+077d34fa085df0b2f56f8837c4054cd6802dff6f90ebba866cae907ef650c3d9  attachments/text/AS-A.md
+0ed0bbf911175614698d933b3af1941524a3258837c1d0034983b8bd7305c62b  attachments/text/AS-B.md
+0bb511a41da0cbda37ab421b4373ee3aa707d41e710ae8aa8b7ce73507b21df1  attachments/text/AS-C.md
+b8ed69211850ab9ccbec4bec08ff2bfe3bc8be54ad9e8ab4eb6c3ee761ae34b9  attachments/text/AS-D.md
+e8f1010305efd621d9a8453a5e410069c954aa1c12167ef5b7e3c36d854e9eab  attachments/text/AS-E.md
+03aeb4189100b4828f978b2f2d1c0ba6bf404cea9ffa5c98f8dd23a178ee8b60  attachments/text/AS-F.md
+776525154082b688e614203de024aae40f944cfff75e66235ca377f1f3924211  attachments/text/AS-G.md
+e64d69b3b41324a0a2d459326b7c80e01b9e837e8997150cf85e8e4abee86fd0  attachments/text/AS-H.md
+bcb8a53e389a9a2babfeaa6ea981a16f29d86528c2f64ddfe1e0d834caa4b65c  attachments/text/AS-I.md
+da148296fe7bdc1c7bf01898116924b0eeaa83dcc56bd638dba224f876ca47f4  attachments/text/AS-J.md
+a7ffe8dd2ffd7a46daa14fcaea3c1079e38c4a33d43c716ad851804dbd440b47  attachments/text/AS-K.md
+39d5e459b7054160a3525568125420599609639cbaec056dbafb64fd26d3a4c4  attachments/text/AS-L.md
+256438b26e2a30c75a42d1cd038731f44fc3a1ef7b78730a55ca4c0e45ef7e57  attachments/text/AS-M.md
+6bf3263aca16f3aa7164db98d541c6060cc6b73fdf0f3d8dcdf38d7d7c1a5d32  attachments/text/AS-N.md
+2a3bc6e9eab5a5c114516759201751f1474f069eb10782918f56e9f786a24e03  attachments/text/AS-O.md
+11680375bfbcc5d902a422a5de4c5220bd839754a6ea97823f7b8c2ed64a842e  attachments/text/AS-P.md
